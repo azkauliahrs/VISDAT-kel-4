@@ -38,12 +38,12 @@ VISDAT-kel-4/
 └── README.md
 ```
 
-*`CODE R/`: berisi kode/sintaks bahasa pemrograman R untuk pengolahan data, visualisasi, dan analisis statistik.
-*`DATASET/`: berisi dataset sekunder dari BPS yang mencakup 38 provinsi di Indonesia (variabel Y: Gini Ratio, serta variabel X: PDRB per kapita, TPT, dan Kepadatan Penduduk).
-*`LAPORAN/`: berisi dokumen laporan akhir proyek analisis dan visualisasi data.
-*`POSTER/`: berisi file poster infografis yang merangkum temuan utama proyek.
-*`PRESENTATION/`: berisi file presentasi proyek dalam format PDF.
-*`README.md`: berisi informasi umum proyek, struktur repositori, dan petunjuk menjalankan kode R.
+* `CODE R/`: berisi kode/sintaks bahasa pemrograman R untuk pengolahan data, visualisasi, dan analisis statistik.
+* `DATASET/`: berisi dataset sekunder dari BPS yang mencakup 38 provinsi di Indonesia (variabel Y: Gini Ratio, serta variabel X: PDRB per kapita, TPT, dan Kepadatan Penduduk).
+* `LAPORAN/`: berisi dokumen laporan akhir proyek analisis dan visualisasi data.
+* `POSTER/`: berisi file poster infografis yang merangkum temuan utama proyek.
+* `PRESENTATION/`: berisi file presentasi proyek dalam format PDF.
+* `README.md`: berisi informasi umum proyek, struktur repositori, dan petunjuk menjalankan kode R.
 
 ## Petunjuk Menjalankan Kode R
 Untuk menjalankan sintaks R pada proyek ini, ikuti langkah-langkah berikut:
